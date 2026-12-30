@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" fill="#FFFFFF" />
+  <g fill="none" stroke="#0066CC" stroke-opacity="0.06" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Camarón minimalista (arriba izquierda) -->
+    <g transform="translate(36, 36) rotate(-14)">
+      <path d="M6 26 C6 14 14 6 26 6 C33 6 38 10 38 15 C38 20 34 23 29 23 C25 23 22 20.5 22 17.5 C22 15 24 13.5 26.5 13.5" />
+      <path d="M6 26 L1 32 M10 27 L9 34 M14 27 L16 33" />
+      <path d="M26 6 C22 2 18 1 14 2" />
+      <circle cx="29" cy="11.5" r="0.9" fill="#0066CC" fill-opacity="0.06" stroke="none" />
+    </g>
+
+    <!-- Hoja de palmera tropical (arriba derecha) -->
+    <g transform="translate(152, 24) rotate(18)">
+      <path d="M2 46 Q20 26 42 4" />
+      <path d="M12 36 Q4 28 2 18" />
+      <path d="M19 29 Q12 18 12 8" />
+      <path d="M27 20 Q22 10 24 2" />
+      <path d="M16 32 Q28 32 36 28" />
+      <path d="M23 24 Q34 24 44 18" />
+      <path d="M31 15 Q40 15 48 10" />
+    </g>
+
+    <!-- Olas de mar estilizadas (centro) -->
+    <g transform="translate(88, 114)">
+      <path d="M0 8 Q12 0 24 8 T48 8 T72 8" />
+      <path d="M10 18 Q22 10 34 18 T58 18" />
+    </g>
+
+    <!-- Hoja de palmera pequeña (abajo izquierda) -->
+    <g transform="translate(26, 156) rotate(-22)">
+      <path d="M2 42 Q18 22 36 4" />
+      <path d="M12 31 Q4 24 3 16" />
+      <path d="M19 23 Q13 14 14 6" />
+      <path d="M15 28 Q26 28 33 24" />
+      <path d="M22 19 Q31 19 39 14" />
+    </g>
+
+    <!-- Camarón minimalista (abajo derecha) -->
+    <g transform="translate(156, 156) rotate(16)">
+      <path d="M6 24 C6 13 13 6 24 6 C30 6 34 9 34 14 C34 18.5 30.5 21 26 21 C22.5 21 20 19 20 16 C20 13.8 22 12.5 24 12.5" />
+      <path d="M6 24 L2 29 M10 25 L9 31 M14 25 L16 30" />
+      <path d="M24 6 C20 2.5 16.5 1.5 13 2.5" />
+    </g>
+
+    <!-- Pequeña ola sutil de borde para continuidad sin costuras -->
+    <path d="M104 16 Q116 10 128 16 T152 16" />
+    <path d="M104 256 Q116 250 128 256" />
+  </g>
+</svg>
